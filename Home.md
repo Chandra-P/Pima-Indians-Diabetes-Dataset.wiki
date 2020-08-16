@@ -1,4 +1,4 @@
-Welcome to the Pima-Indians-Diabetes-Dataset wiki!
+Welcome to the Pima-Indians-Diabetes-Dataset Exploratory Data Analysis by Chandramouli_P wiki!
 
 Context -
 
